@@ -24,9 +24,9 @@ const BantuLinkLanding: React.FC = () => {
         <nav className="px-6 py-6 md:px-12">
           <div className="max-w-7xl mx-auto flex items-center justify-between">
             <img
-              src="/img.jpg"
+              src="/BantuLink_Logo_try_Final1-removebg-preview.png"
               alt="BantuLink Logo"
-              className="h-18 md:h-20 w-auto"
+              className="h-22 md:h-30 w-auto"
             />
 
 
@@ -87,11 +87,11 @@ const BantuLinkLanding: React.FC = () => {
           <div className="max-w-5xl mx-auto text-center">
             {/* Main Heading */}
             <h1 className="text-5xl md:text-7xl lg:text-5xl font-bold mb-8 leading-tight">
-              <span className="text-gray-900">Manage Your Social Media</span>
+              <span className="text-black-500">Manage Your Social Media</span>
               <br />
-              <span className="text-gray-900">In One Place</span>
+              <span className="text-yellow-300">In One Place</span>
               <br />
-              <span className="text-orange-900">with Ease!</span>
+              <span className="text-red-600">With Ease!</span>
             </h1>
 
             {/* Subheading */}
